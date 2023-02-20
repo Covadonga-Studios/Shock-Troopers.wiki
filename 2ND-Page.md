@@ -1,1 +1,0 @@
-This page will live with the eternal burden of not being 1st
