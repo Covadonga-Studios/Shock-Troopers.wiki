@@ -1,5 +1,5 @@
 # Hey, you found our wiki!
-## Shock Troopers - Covadonga Studios
+## Welcome to Project1 - Shock Troopers - Covadonga Studios
 
 For the duration of this semester, as **Covadonga Studios**, we'll be doing our best efforts to recreate the Neo-Geo game, **Shock Troopers**, created in 1997, leading to a series of 6 titles.
 The game was originally developed by **Saurus** and published by **SNK**. 
@@ -10,3 +10,24 @@ When it came out for the Neo-Geo arcade and home platform, it snuck into the top
 Speaking about the game itself, it's an eight way shooter "_run and gun_" that offers a lot of gameplay options considering the year it was released on. 
 The player will be able to choose how to approach every level, either "_Team Battle_" or "_Lonely Wolf_". 
 The gameplay itself is pretty intuitive, containing eight way movement and shooting and our main goal being killing enemies and going forward to the end of the level while dodging bullets and putting our abilities, like rolls or grenades, to the best use possible.
+
+
+# Covadonga Studios' Logo
+
+![CovadongaStudios](https://user-images.githubusercontent.com/74564975/221544793-dc7ab73b-e649-4a04-b085-25d004ef4bd3.jpg)
+
+#Team:
+-Pau Mora Solé (**Coding**)
+ Github profile
+
+-Daniel Berrio Parra (**Management**)
+ Github profile
+
+-Ivo Montes Moreda (**QA**)
+ Github profile
+
+-Noel Colon Gainza (**Design**)
+ Github profile
+
+-Sergi Gantzer Soler (**Art**)
+ Github profile
