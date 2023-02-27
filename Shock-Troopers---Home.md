@@ -27,7 +27,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
  [Github Profile](https://github.com/Onnda)
 
 -Ivo Montes Moreda (**QA**)
- Github profile
+ [Github profile](https://images.app.goo.gl/Uk8KmopeSHELqPmG9)
 
 -Noel Colon Gainza (**Design**)
  Github profile
