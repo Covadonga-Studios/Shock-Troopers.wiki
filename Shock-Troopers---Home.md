@@ -21,7 +21,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 ## **Team**
 -Pau Mora Solé (**Coding**)
- Github profile
+[Github Profile](https://github.com/Peluchomp)
 
 -Daniel Berrio Parra (**Management**)
  [Github Profile](https://github.com/Onnda)
