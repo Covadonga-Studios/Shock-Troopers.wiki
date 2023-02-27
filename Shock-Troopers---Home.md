@@ -30,7 +30,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
  [Github profile](https://github.com/Ivomm9)
 
 -Noel Colon Gainza (**Design**)
- Github profile
+ [Github profile](https://images.app.goo.gl/wNQfp9pYfEHFxes8A)
 
 -Sergi Gantzer Soler (**Art**)
  [Github Profile](https://github.com/sgantzer12)
