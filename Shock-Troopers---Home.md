@@ -34,3 +34,6 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 -Sergi Gantzer Soler (**Art**)
  [Github Profile](https://github.com/sgantzer12)
+
+-Oliver Antonio Santos (**Slave**)
+[Github Profile](https://i.kym-cdn.com/entries/icons/original/000/034/213/cover2.jpg)
