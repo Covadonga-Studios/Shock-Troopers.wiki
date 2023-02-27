@@ -14,6 +14,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 ## **Covadonga Studios' Logo**
 
+![Jackal shooting](https://user-images.githubusercontent.com/125265329/221550700-19307a43-892a-4372-9247-767be81d37d7.gif)
 
 ![CovadongaStudios](https://user-images.githubusercontent.com/74564975/221546262-7b4d5f70-5780-485d-8219-bff083237abb.jpg)
 
