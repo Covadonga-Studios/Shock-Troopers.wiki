@@ -14,9 +14,10 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 # Covadonga Studios' Logo
 
-![CovadongaStudios](https://user-images.githubusercontent.com/74564975/221544793-dc7ab73b-e649-4a04-b085-25d004ef4bd3.jpg)
+![CovadongaStudios](https://user-images.githubusercontent.com/74564975/221544793-dc7ab73b-e649-4a04-b085-25d004ef4bd3.jpg =80x120)
 
-#Team:
+
+# Team:
 -Pau Mora Solé (**Coding**)
  Github profile
 
