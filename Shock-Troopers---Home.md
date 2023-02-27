@@ -12,14 +12,14 @@ The player will be able to choose how to approach every level, either "_Team Bat
 The gameplay itself is pretty intuitive, containing eight way movement and shooting and our main goal being killing enemies and going forward to the end of the level while dodging bullets and putting our abilities, like rolls or grenades, to the best use possible.
 
 
-# Covadonga Studios' Logo
+## **Covadonga Studios' Logo**
 
 
 ![CovadongaStudios](https://user-images.githubusercontent.com/74564975/221546262-7b4d5f70-5780-485d-8219-bff083237abb.jpg)
 
 
 
-# Team:
+## **Team**
 -Pau Mora Solé (**Coding**)
  Github profile
 
