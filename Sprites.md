@@ -1,5 +1,7 @@
 # Player Character
 
+(for now, due to the complexity of the characters, we will only use milky)
+
 ![Neo Geo NGCD - Shock Troopers - Milky](https://user-images.githubusercontent.com/125265329/222690185-e7ecdccc-8414-414d-bb68-8a1372dca2f1.png)
 
 ***
