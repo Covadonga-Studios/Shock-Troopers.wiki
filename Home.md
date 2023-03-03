@@ -36,7 +36,3 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 -Sergi Gantzer Soler (**Art**)
  [Github Profile](https://github.com/sgantzer12)
-
-
-
-[Extra things](https://media.tenor.com/SeQJOSsfAZ8AAAAC/dog-jumpscare-dog.gif)
