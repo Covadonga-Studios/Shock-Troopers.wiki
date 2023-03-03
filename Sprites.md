@@ -8,3 +8,12 @@
 
 ![Neo Geo NGCD - Shock Troopers - Guns](https://user-images.githubusercontent.com/125265329/222690670-dc5c54e2-2b5d-4194-a8f0-7b6ec11487c0.png)
 ![Neo Geo NGCD - Shock Troopers - Items](https://user-images.githubusercontent.com/125265329/222690724-fd4d1674-4cc9-4353-8d3e-adc0ca0b2720.png)
+
+
+***
+
+# UI
+
+![Neo Geo NGCD - Shock Troopers - Character Select](https://user-images.githubusercontent.com/125265329/222691573-e6f14877-cc51-4d35-bdea-77ed1e4962a4.png)
+
+![Neo Geo NGCD - Shock Troopers - Player Spawn Indicator](https://user-images.githubusercontent.com/125265329/222691735-17253878-b9e3-43da-ac35-60a51bc85457.png)
