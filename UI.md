@@ -32,5 +32,6 @@ In the top part of the screen you can see which character each player has chosen
 ![Top](https://user-images.githubusercontent.com/60668777/222919896-1d6a6d33-78b3-4df5-82df-d85796df791b.PNG)
 
 In the bottom part of the screen you can see how many special abilities (left icon) are left to use. And the type of weapon (right icon) and the number of bullets left. Each player has one of these sets of UI for player 1 on the bottom left and for player 2 on the bottom right.
+
 ![bottom](https://user-images.githubusercontent.com/60668777/222920606-a66a4437-7adb-4f9c-bb99-69ed7424ac55.png)
 
