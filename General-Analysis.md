@@ -1,24 +1,29 @@
-# INSPIRACIONES
+# GENRE, SIMILAR, ETC..
+## INSPIRACIONES
 AKARI 
 MERCS
 BLOODY WOLF/ BATTLE RANGERS
-# COMPETIDORES
+## COMPETIDORES
 METAL SLUG
 CYBER LIP
 SUPER TURRICAN
-# posicionamiento
+## posicionamiento
 In Japan, Game Machine listed Shock Troopers on their December 15, 1998 issue as being the thirteenth most-successful arcade game of the month.
 # Caracteristicas
 La NEO GEO "arcade" fue la primera que tuvo un gran exito con el sistema de cambiar de juego con cartuchos en lugar de cambiar la maquina entera, mas tarde sacaron la neo geo de casa
 Primera consola en hacer uso de memory cards
 todos los circuitos estan integrados en una placa
-CPU 
+
+# TECHNICAL PROFILE
+## CPU 
 Motor Glass 68k 12MHz la misma que la Atari ET, Mega Drive, Comodore amiga 500, con la diferencia que esas iban a 8MHz 
 CPU2 
 Zilog z80 4MHz el mismo que los Spectrum MSX, Master Sistem, Mega Drive
-RAM 
+
+## RAM 
 tenia chips repartidos por toda la placa de la marca SONY: 64k RAM de trabajo, 68k RAM para video, 2k para el procesador z80
-CHIPS GRAFICOS Y SONIDO 
+
+## CHIPS GRAFICOS Y SONIDO 
 Tenia 2  custom chips: el 9 1 y el SPC2 A2. Gracias a estos podia llegar a generar imagenes en movimiento de hasta 4096 colores de una paleta de 65k a una resolucion de 320x224
 Sonido 
 YAMAHA YM2610 este chip le daba a la Neo Geo un sonido de 15 canales de calidad CD y 7 canales para efectos de sonido digital, estaba apoyando por la CPU z80 para su correcto funcionamiento similar a lo que hacia la Mega Drive
