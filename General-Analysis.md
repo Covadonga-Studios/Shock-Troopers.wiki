@@ -15,10 +15,7 @@ Primera consola en hacer uso de memory cards
 todos los circuitos estan integrados en una placa
 
 # TECHNICAL PROFILE
-## CPU 
-Motor Glass 68k 12MHz la misma que la Atari ET, Mega Drive, Comodore amiga 500, con la diferencia que esas iban a 8MHz 
-CPU2 
-Zilog z80 4MHz el mismo que los Spectrum MSX, Master Sistem, Mega Drive
+The Neo Geo had all of its circuits in a single plate, that was uncommon in that time. It had two CPUs, the main one was the Motor Glass 68000 12MHz, the same as the Atari ST, the Mega Drive, the Comodore amiga 500 with the difference that those worked at 8MHz so the Neo Geo was much faster. The secondary CPU was the Zilog z80 4MHz, the same one as the Spectrum MSX, the Master System and the Mega Drive. Talking about the RAM, it had chips all around the plate of the SONY company: 64kG RAM of work, 68kG RAM for video, 2kG for the processor z80.
 
 ## RAM 
 tenia chips repartidos por toda la placa de la marca SONY: 64k RAM de trabajo, 68k RAM para video, 2k para el procesador z80
@@ -31,6 +28,4 @@ La consola podia manejar hasta 3 planos de scroll, 380 sprites de forma simultan
 
 ## History
 By the time of the Shock Troopers there was a war in progress between Capcom and SNK. As a result of this SNK launched the Neo Geo(arcade) that made a huge advance for those time, it was the first great succesfull arcade with a system of cardridges to change between games instead of changing the whole machine that was the unique method in this era. 
-La NEO GEO "arcade" fue la primera que tuvo un gran exito con el sistema de cambiar de juego con cartuchos en lugar de cambiar la maquina entera, mas tarde sacaron la neo geo de casa
-todos los circuitos estan integrados en una placa
-Primera consola en hacer uso de memory cards, para guardar la partida en tus juegos
+SNK didn't allow companies to do third party to them console so they needed to develop lots of games by their own because they had the most powerfull cosole in that time but no games in it, by this amount of developing and also port the most succesfull games of their arcades to the Neo Geo AES, this is how it born Shock Troopers.
