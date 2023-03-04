@@ -1,12 +1,14 @@
 # GENRE, SIMILAR, ETC..
 ## THE GENRE
 Shock Troopers it's a Run and Gun game, this is a type of shoot'em up. Originally shot'em up games born with the Spacewar!, this games later evolved and diversificated to fixed, rail, tube, scrolling shoters, bullet hell genre and our's, Run and Gun.
+
 In Run and Gun games the main character usually walks on foot and can also ride vehicles. It has a multidirectional shot and movement, this games used to have perspective views with lateral, vertical or isometric desplacement. 
 ## SIMILAR GAMES
 Shock Troopers it's not the first game of its genre and neither of its themathic, there are some games that inspired Shock Troopers that where popular 10 years before its release such as Ikari Warriors, Mercs or Battle Rangers (or Bloody Wolf). By the time of Shock Troopers there were similar games too that were its competitors, some run and gun games of the moment where Cyber Lip or Super Turrican but the big one with a similar ambientation was Metal Slug.
 
 ## POSITIONING
-A Japanesse magazine listed Shock Troopers as the thirteenth most successful arcade game of the month in December 98. It was a game that had a lot of precence in Arcade's and pubs
+A Japanesse magazine listed Shock Troopers as the thirteenth most successful arcade game of the month in December 98. It was a game that had a lot of precence in Arcade's and pubs.
+
 In Japan, Game Machine listed Shock Troopers on their December 15, 1998 issue as being the thirteenth most-successful arcade game of the month.
 Is it 
 
