@@ -31,12 +31,12 @@ Shock Troopers was developed by Saurus and published in 11 november of 1997 by S
 
 - https://www.thegamer.com/best-run-and-gun-games/#gunstar-heroes
 
--https://www.youtube.com/watch?v=_8_u7cYlMKo
+- https://www.youtube.com/watch?v=_8_u7cYlMKo
 
--https://www.youtube.com/watch?v=oUp5O80YcxQ
+- https://www.youtube.com/watch?v=oUp5O80YcxQ
 
--https://www.youtube.com/watch?v=kPNnwW_T0iU
+- https://www.youtube.com/watch?v=kPNnwW_T0iU
 
--https://es.wikipedia.org/wiki/Matamarcianos#Run_and_gun
+- https://es.wikipedia.org/wiki/Matamarcianos#Run_and_gun
 
--https://www.youtube.com/watch?v=7bRWjc3yfiU
+- https://www.youtube.com/watch?v=7bRWjc3yfiU
