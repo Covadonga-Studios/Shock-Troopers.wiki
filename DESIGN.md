@@ -1,6 +1,6 @@
 **Narrative Structure:**
 -
-Its time of war, a terrorist organization by the name of Bloody Scorpions are after the recognized scientist George Diamond and his granddaughter Cecilia, with the purpose of acquiring the recipe for a drug that enhances human capabilities to those of a superhero. This drug is called Alpha-301.
+It's time of war, a terrorist organization by the name of Bloody Scorpions are after the recognized scientist George Diamond and his granddaughter Cecilia, with the purpose of acquiring the recipe for a drug that enhances human capabilities to those of a superhero. This drug is called Alpha-301.
 Our main objective is, controlling a special-operations international team of eight soldiers, fight through thelevels in with the goal of defeating their leader and save the world.
 
 **Analysis of each level:**
@@ -9,6 +9,7 @@ There's a grand total of 15 levels (5 per each route) and a final boss fight in 
 With the fight being so challenging, we'll have to decide propperly the route to take. There's three routes. Mountain, Jungle and Valley, each one leading to the same boss fight and offering a unique set of levels and enemies, which can affect the player's tragectory until they reach the final boss fight. That's why, even though the result should be the same, we have to choose carefully and taking into account the things we'll find in our way and the profile of our characters so that we can reach the final boss in the best shape possible.
 
 Next, we'll be talking about every level divided by routes:
+
 **Route 1: Jungle**
 
 1.1 Jungle: (takes place in a dense jungle, enemy soldiers hidden behind trees and bushes and lots of landmines.)
