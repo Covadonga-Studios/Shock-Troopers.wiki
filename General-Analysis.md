@@ -8,7 +8,7 @@ Shock Troopers it's not the first game of its genre and neither of its themathic
 ## POSITIONING
 A Japanesse magazine listed Shock Troopers as the thirteenth most successful arcade game of the month in December 98. It was a game that had a lot of precence in Arcade's and pubs
 In Japan, Game Machine listed Shock Troopers on their December 15, 1998 issue as being the thirteenth most-successful arcade game of the month.
-Shock troopers fue un juego con gran impacto, tal que muchas revistas lo ponen en su lista de Arcade clasicos y 
+Is it 
 
 
 # TECHNICAL PROFILE
