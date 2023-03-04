@@ -4,7 +4,6 @@ Its time of war, a terrorist organization by the name of Bloody Scorpions are af
 Our main objective is, controlling a special-operations international team of eight soldiers, fight through thelevels in with the goal of defeating their leader and save the world.
 
 **Analysis of each level:**
--
 
 **Gameplay:**
 
