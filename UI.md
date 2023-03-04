@@ -1,3 +1,5 @@
+## Menus
+
 # Title Screen
 
 The intro scene plays an animation and when it ends the tittle appears with the insert coin text.
@@ -10,3 +12,5 @@ After you intert a coin a quick tutorial animation appears.
 
 The character selection UI allows you to choose between 8 characters and 2 modes the "lone wolf" where you only select one character and the team battle where you select 3 characters.
 ![character selection](https://user-images.githubusercontent.com/60668777/222915735-205d63ca-9151-41a0-ac60-62f4fd2ce028.png)
+
+# World map
