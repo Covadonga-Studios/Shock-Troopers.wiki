@@ -1,6 +1,6 @@
-## Menus
+# Menus
 
-# Title Screen
+## Title Screen
 
 The intro scene plays an animation and when it ends the tittle appears with the insert coin text.
 ![title screen](https://user-images.githubusercontent.com/60668777/222915526-13d135de-824e-43b5-b8af-40d782f4e881.png)
@@ -8,9 +8,11 @@ The intro scene plays an animation and when it ends the tittle appears with the 
 After you intert a coin a quick tutorial animation appears.
 ![tutorial](https://user-images.githubusercontent.com/60668777/222915623-25e89f6c-cd21-4392-903a-2fb265a62829.png)
 
-# Character selection
+## Character selection
 
 The character selection UI allows you to choose between 8 characters and 2 modes the "lone wolf" where you only select one character and the team battle where you select 3 characters.
 ![character selection](https://user-images.githubusercontent.com/60668777/222915735-205d63ca-9151-41a0-ac60-62f4fd2ce028.png)
 
-# World map
+## World map
+
+Here you can select the level you want to play, there are three routes with 5 levels each 
