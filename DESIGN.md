@@ -5,6 +5,46 @@ Our main objective is, controlling a special-operations international team of ei
 
 **Analysis of each level:**
 -
+There's a grand total of 15 levels (5 per each route) and a final boss fight in common against a massive tank called "iron sentinel". The final fight is kind of challenging, we'll have to fight against the tank's various weapons and defenses. The tank has a variety of attacks, including machine guns, missiles, and a devastating laser beam, and the player must dodge or destroy these attacks while draining the tank's health.
+With the fight being so challenging, we'll have to decide propperly the route to take. There's three routes. Mountain, Jungle and Valley, each one leading to the same boss fight and offering a unique set of levels and enemies, which can affect the player's tragectory until they reach the final boss fight. That's why, even though the result should be the same, we have to choose carefully and taking into account the things we'll find in our way and the profile of our characters so that we can reach the final boss in the best shape possible.
+
+Next, we'll be talking about every level divided by routes:
+**Route 1: Jungle**
+
+1.1 Jungle: (takes place in a dense jungle, enemy soldiers hidden behind trees and bushes and lots of landmines.)
+
+1.2 Village: (takes place in a small village, traverse the narrow streets while killing enemy soldiers and avoiding exploding barrels.)
+
+1.3 Factory: (takes place in a factory, destroy machinery and fight off enemy soldiers.)
+
+1.4 Airport: (takes place in an airport, with enemy soldiers and tanks, we have ro reach the end of the runway.)
+
+1.5 Boss Battle: (takes place in a bridge, where we'll fight an helicopter.)
+
+**Route 2: Valley**
+
+2.1 Valley: (takes place in a rocky valley, kill soldiers hiding behind boulders and rocks, and avoid falling rocks.)
+
+2.2 Canyon: (takes place inside a canyon, we must navigate through narrow passages killing soldiers and avoiding falling boulders.)
+
+2.3 Military Base: (takes place inside a military base, we must fight off soldiers and tanks while destroying the targets.)
+
+2.4 Harbor: (takes place in a harbor, we must kill soldiers and gunboats trying to stop the us from reaching the end of the pier.)
+
+2.5 Boss Battle: (takes place in a bridge, where we'll fight an helicopter.)
+
+**Route 3: Mountain**
+
+3.1 Mountain: (takes place in a snowy mountain range, we must kill soldiers hiding behind trees and rocks while avoiding falling icicles.)
+
+3.2 Frozen Wasteland: (takes place in a frozen wasteland, we must navigate through narrow passages, killing soldiers and avoiding avalanches.)
+
+3.3 Underground Base: (takes place inside an underground base, we must kill soldiers and robots while destroying the targets.)
+
+3.4 Missile Silo: (takes place in a missile silo, we must kill soldiers and turrets trying to stop the us from reaching the control room.)
+
+3.5 Boss Battle: (takes place in a bridge, where we'll fight an helicopter.)
+
 
 **Gameplay:**
 -
