@@ -17,3 +17,11 @@ The character selection UI allows you to choose between 8 characters and 2 modes
 
 Here you can select the level you want to play, there are three routes with 5 levels each 
 ![World map](https://user-images.githubusercontent.com/60668777/222916367-d3bfd9d3-6fde-4f78-8a25-109b40a3a42b.png)
+
+
+# General UI
+
+This is the UI that you see when you are inside a level
+![UI](https://user-images.githubusercontent.com/60668777/222918835-bff9c0af-09bb-4262-8f3a-def8cd1f2bd0.png)
+
+### HP
