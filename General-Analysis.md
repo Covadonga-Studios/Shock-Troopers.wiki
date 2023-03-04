@@ -1,4 +1,4 @@
-# GAME ANALISIS
+
 ## THE GENRE
 Shock Troopers it's a Run and Gun game, this is a type of shoot'em up. Originally shot'em up games born with the Spacewar!, this games later evolved and diversificated to fixed, rail, tube, scrolling shoters, bullet hell genre and our's, Run and Gun.
 
@@ -11,7 +11,7 @@ Shock Troopers it's not the first game of its genre and neither of its themathic
 A Japanesse magazine listed Shock Troopers as the thirteenth most successful arcade game of the month in December 98. It was a game that had a lot of precence in Arcade's and pubs. In Japan, Game Machine listed Shock Troopers on their December 15, 1998 issue as being the thirteenth most-successful arcade game of the month. Is it considered Metal Slug as a direct competitor of Shock Troopers but some experts say that they are completely diferent games that don't bother each other.
 
 
-# TECHNICAL PROFILE
+##  TECHNICAL PROFILE
 The Neo Geo had all of its circuits in a single plate, that was uncommon in that time. 
 
 It had two CPUs, the main one was the Motor Glass 68000 12MHz, the same as the Atari ST, the Mega Drive, the Comodore amiga 500 with the difference that those worked at 8MHz so the Neo Geo was much faster. The secondary CPU was the Zilog z80 4MHz, the same one as the Spectrum MSX, the Master System and the Mega Drive. 
