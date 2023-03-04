@@ -1,6 +1,7 @@
 # GENRE, SIMILAR, ETC..
 ## el genero
-
+Shock Troopers it's a Run and Gun game, this is a type of shoot'em up. Originally shot'em up games born with the Spacewar!, this games later evolved and diversificated to fixed, rail, tube, scrolling shoters, bullet hell genre and our's, Run and Gun.
+In Run and Gun games the main character usually walks on foot and can also ride vehicles. It has a multidirectional movement and this games used to have perspective views with lateral, vertical or isometric desplacement. 
 ## INSPIRACIONES
 AKARI 
 MERCS
