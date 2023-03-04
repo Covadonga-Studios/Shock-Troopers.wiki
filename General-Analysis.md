@@ -1,8 +1,9 @@
-# GENRE, SIMILAR, ETC..
+# GAME ANALISIS
 ## THE GENRE
 Shock Troopers it's a Run and Gun game, this is a type of shoot'em up. Originally shot'em up games born with the Spacewar!, this games later evolved and diversificated to fixed, rail, tube, scrolling shoters, bullet hell genre and our's, Run and Gun.
 
 In Run and Gun games the main character usually walks on foot and can also ride vehicles. It has a multidirectional shot and movement, this games used to have perspective views with lateral, vertical or isometric desplacement. 
+
 ## SIMILAR GAMES
 Shock Troopers it's not the first game of its genre and neither of its themathic, there are some games that inspired Shock Troopers that where popular 10 years before its release such as Ikari Warriors, Mercs or Battle Rangers (or Bloody Wolf). By the time of Shock Troopers there were similar games too that were its competitors, some run and gun games of the moment where Cyber Lip or Super Turrican but the big one with a similar ambientation was Metal Slug.
 
@@ -22,7 +23,7 @@ About GPU the Neo Geo had two custom chips: the 91 and the SPC2A2, thanks to the
 For the sound section the Neo Geo had a Yamaha YM2610, this chip gave the console 15 channels of CD quality a 7 channels of digital sound effects, it was supported by the z80 CPU for it to work correctly, the same way as the Mega Drive did.
 
 
-## History of the Game
+## HISTORY OF THE GAME
 Shock Troopers was developed by Saurus and published in 11 november of 1997 by SNK for the Neo Geo Arcade System, and also for the Neo Geo AES not much later. After this it was re-released for Play Station 2, PSP, Wii, Play Station 3, Linux, Macintosh, Microsoft Windows and Nintendo Switch. It has a sequel called Shock Troopers: 2nd Squad with an unrelated story and completely different characters.
 
 ## BIBLIOGRAPHY
