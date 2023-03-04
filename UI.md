@@ -25,6 +25,7 @@ This is the UI that you see when you are inside a level.
 ![UI](https://user-images.githubusercontent.com/60668777/222918835-bff9c0af-09bb-4262-8f3a-def8cd1f2bd0.png)
 
 The hp bar is on the left-side for player 1 and on the right-side of the screen for player 2. The yellow part of the bar represents the hp you have left.
+
 ![HP bar](https://user-images.githubusercontent.com/60668777/222919641-6051f66b-31cc-4c95-8b75-7ca8d994a698.png)
 
 In the top part of the UI you can see which character each player has chosen represented by an image. Next to that image there is the score of each player (the yellow text) and next to that is the time left.
