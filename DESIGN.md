@@ -5,7 +5,8 @@ Our main objective is, controlling a special-operations international team of ei
 
 **Analysis of each level:**
 -
-There's a grand total of 15 levels (5 per each route) and a final boss fight in common against a massive tank called "iron sentinel". The final fight is kind of challenging, we'll have to fight against the tank's various weapons and defenses. The tank has a variety of attacks, including machine guns, missiles, and a devastating laser beam, and the player must dodge or destroy these attacks while draining the tank's health.
+There's a grand total of 15 levels (5 per each route) and a final boss fight in common against a powerful enemy that we'll have to fight off on top of a plane.
+The final fight is kind of challenging, we'll have to fight against the enemy's various weapons and defenses. The boss has a variety of attacks, including machine guns and missiles, among others that the player must dodge or destroy while draining the boss's health.
 With the fight being so challenging, we'll have to decide propperly the route to take. There's three routes. Mountain, Jungle and Valley, each one leading to the same boss fight and offering a unique set of levels and enemies, which can affect the player's tragectory until they reach the final boss fight. That's why, even though the result should be the same, we have to choose carefully and taking into account the things we'll find in our way and the profile of our characters so that we can reach the final boss in the best shape possible.
 
 Next, we'll be talking about every level divided by routes:
