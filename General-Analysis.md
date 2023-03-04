@@ -15,16 +15,8 @@ Primera consola en hacer uso de memory cards
 todos los circuitos estan integrados en una placa
 
 # TECHNICAL PROFILE
-The Neo Geo had all of its circuits in a single plate, that was uncommon in that time. It had two CPUs, the main one was the Motor Glass 68000 12MHz, the same as the Atari ST, the Mega Drive, the Comodore amiga 500 with the difference that those worked at 8MHz so the Neo Geo was much faster. The secondary CPU was the Zilog z80 4MHz, the same one as the Spectrum MSX, the Master System and the Mega Drive. Talking about the RAM, it had chips all around the plate of the SONY company: 64kG RAM of work, 68kG RAM for video, 2kG for the processor z80.
+The Neo Geo had all of its circuits in a single plate, that was uncommon in that time. It had two CPUs, the main one was the Motor Glass 68000 12MHz, the same as the Atari ST, the Mega Drive, the Comodore amiga 500 with the difference that those worked at 8MHz so the Neo Geo was much faster. The secondary CPU was the Zilog z80 4MHz, the same one as the Spectrum MSX, the Master System and the Mega Drive. Talking about the RAM, it had chips all around the plate of the SONY company: 64kG RAM of work, 68kG RAM for video, 2kG for the processor z80. About GPU the Neo Geo had two custom chips: the 91 and the SPC2A2, thanks to them it could generate a framerate of 59,599 frames /second, images in movement of 4096 colours from a palette of 65k with a resolution of 320x224, it also could bear up to three planes in scroll and 380 sprites in movement simultaneously(something impossible for Mega Drive or Super Nintendo). For the sound section the Neo Geo had a Yamaha YM2610, this chip gave the console 15 channels of CD quality a 7 channels of digital sound effects, it was supported by the z80 CPU for it to work correctly, the same way as the Mega Drive did.
 
-## RAM 
-tenia chips repartidos por toda la placa de la marca SONY: 64k RAM de trabajo, 68k RAM para video, 2k para el procesador z80
-
-## CHIPS GRAFICOS Y SONIDO 
-Tenia 2  custom chips: el 9 1 y el SPC2 A2. Gracias a estos podia llegar a generar imagenes en movimiento de hasta 4096 colores de una paleta de 65k a una resolucion de 320x224
-Sonido 
-YAMAHA YM2610 este chip le daba a la Neo Geo un sonido de 15 canales de calidad CD y 7 canales para efectos de sonido digital, estaba apoyando por la CPU z80 para su correcto funcionamiento similar a lo que hacia la Mega Drive
-La consola podia manejar hasta 3 planos de scroll, 380 sprites de forma simultanea con sus 4096 colores simultaneos en pantalla(Algo impensable para la Mega Drive o la SUper Nintendo)
 
 ## History
 By the time of the Shock Troopers there was a war in progress between Capcom and SNK. As a result of this SNK launched the Neo Geo(arcade) that made a huge advance for those time, it was the first great succesfull arcade with a system of cardridges to change between games instead of changing the whole machine that was the unique method in this era. 
