@@ -14,7 +14,15 @@ Is it
 
 
 # TECHNICAL PROFILE
-The Neo Geo had all of its circuits in a single plate, that was uncommon in that time. It had two CPUs, the main one was the Motor Glass 68000 12MHz, the same as the Atari ST, the Mega Drive, the Comodore amiga 500 with the difference that those worked at 8MHz so the Neo Geo was much faster. The secondary CPU was the Zilog z80 4MHz, the same one as the Spectrum MSX, the Master System and the Mega Drive. Talking about the RAM, it had chips all around the plate of the SONY company: 64kG RAM of work, 68kG RAM for video, 2kG for the processor z80. About GPU the Neo Geo had two custom chips: the 91 and the SPC2A2, thanks to them it could generate a framerate of 59,599 frames /second, images in movement of 4096 colours from a palette of 65k with a resolution of 320x224, it also could bear up to three planes in scroll and 380 sprites in movement simultaneously(something impossible for Mega Drive or Super Nintendo). For the sound section the Neo Geo had a Yamaha YM2610, this chip gave the console 15 channels of CD quality a 7 channels of digital sound effects, it was supported by the z80 CPU for it to work correctly, the same way as the Mega Drive did.
+The Neo Geo had all of its circuits in a single plate, that was uncommon in that time. 
+
+It had two CPUs, the main one was the Motor Glass 68000 12MHz, the same as the Atari ST, the Mega Drive, the Comodore amiga 500 with the difference that those worked at 8MHz so the Neo Geo was much faster. The secondary CPU was the Zilog z80 4MHz, the same one as the Spectrum MSX, the Master System and the Mega Drive. 
+
+Talking about the RAM, it had chips all around the plate of the SONY company: 64kG RAM of work, 68kG RAM for video, 2kG for the processor z80. 
+
+About GPU the Neo Geo had two custom chips: the 91 and the SPC2A2, thanks to them it could generate a framerate of 59,599 frames /second, images in movement of 4096 colours from a palette of 65k with a resolution of 320x224, it also could bear up to three planes in scroll and 380 sprites in movement simultaneously(something impossible for Mega Drive or Super Nintendo). 
+
+For the sound section the Neo Geo had a Yamaha YM2610, this chip gave the console 15 channels of CD quality a 7 channels of digital sound effects, it was supported by the z80 CPU for it to work correctly, the same way as the Mega Drive did.
 
 
 ## History of the Game
