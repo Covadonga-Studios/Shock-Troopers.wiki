@@ -1,4 +1,6 @@
 # GENRE, SIMILAR, ETC..
+## el genero
+
 ## INSPIRACIONES
 AKARI 
 MERCS
@@ -9,7 +11,9 @@ CYBER LIP
 SUPER TURRICAN
 ## posicionamiento
 In Japan, Game Machine listed Shock Troopers on their December 15, 1998 issue as being the thirteenth most-successful arcade game of the month.
+Shock troopers fue un juego con gran impacto, tal que muchas revistas de la epoca lo i
 # Caracteristicas
+
 La NEO GEO "arcade" fue la primera que tuvo un gran exito con el sistema de cambiar de juego con cartuchos en lugar de cambiar la maquina entera, mas tarde sacaron la neo geo de casa
 Primera consola en hacer uso de memory cards
 todos los circuitos estan integrados en una placa
