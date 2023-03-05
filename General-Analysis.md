@@ -13,7 +13,9 @@ Shock Troopers it's not the first game of its genre and neither of its themathic
 
 ## POSITIONING
 A Japanesse magazine listed Shock Troopers as the thirteenth most successful arcade game of the month in December 98. It was a game that had a lot of precence in Arcade's and pubs. In Japan, Game Machine listed Shock Troopers on their December 15, 1998 issue as being the thirteenth most-successful arcade game of the month. Is it considered Metal Slug as a direct competitor of Shock Troopers but some experts say that they are completely diferent games that don't bother each other.
+![image](https://user-images.githubusercontent.com/60668777/222961554-ff4f930d-0d41-46fa-b0fa-48e00260f51e.png)
 
+(game machine magazine)
 
 ##  TECHNICAL PROFILE
 The Neo Geo had all of its circuits in a single plate, that was uncommon in that time. 
