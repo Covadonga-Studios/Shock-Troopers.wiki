@@ -36,15 +36,15 @@ Next, we'll be talking about every level divided by routes:
 
 **Route 3: Mountain**
 
-- Stage 1: The first level takes place in a forest area, where players must fight through waves of enemy soldiers and vehicles while avoiding hazards such as exploding barrels and falling logs. The boss of this stage is a helicopter that fires missiles and machine gun bullets while swooping down to attack.
+- Stage 1: The first stage of the mountain route takes place in what looks to be like an ascending route filled with landmines, enemy soldiers and turrets. We encounter a fighter jet that shoots bullets and missiles and acts as a mid level boss. After beating it, we progress a bit more and end up fighting a heavily armed tank as a final boss.
 
-- Stage 2: The second level takes place in a snowy mountain area, with players navigating through icy slopes while avoiding falling boulders and taking out enemy soldiers and turrets. The boss of this stage is a giant tank that requires precise dodging and strategic use of cover to defeat.
+- Stage 2: The second stage takes place on top of a huge truck riding through a cliff, where we'll have to fight parachuters and soldiers. When we drop from the truck we'll have to climb a mountain while fighting off enemy soldiers. Once on top we'll go through a zipline while dodging bullets and defeating parachuters and jetpack riders. Once we get down the zipline we encounter the final boss; a heavily armed helicopter that shoots missiles an bullets.
 
-- Stage 3: The third level takes place in a military base, where players must infiltrate the facility while avoiding laser beams and fighting off enemy soldiers and robotic enemies. The boss of this stage is a giant robotic scorpion that shoots lasers and rockets.
+- Stage 3: The third stage takes place in what looks to be like a small canyon leading up to a volcano where we'll fight off landmines, enemy flamethrowers and rocket launchers as well as lots of soldiers. When we progress through the level we get inside a base located in the volcano where we'll be progressing while defeating enemies. After a while we reach a boss that we've seen before; the modified forklift with spikes and missile launchers and its pilot.
 
-- Stage 4: The fourth level takes place in a city area, where players must fight through streets and buildings while taking out enemy soldiers and tanks. The boss of this stage is a heavily armored tank that requires precise aiming and dodging to defeat.
+- Stage 4: For the fourth stage we are on top of a snowy mountain fighting enemies, turrets and land vehicles while dodging rockets and grenades. After a while, mortars, jetpack riders and armored vehicles will appear and we'll have to defeat those as well. When approaching the end of the level, we find heavy turrets, more mortars and enemies disguised as snowmans. The final boss is, again, a heavily armed helicopter that shoots bullets and missiles.
 
-- Stage 5: The final stage takes place in a heavily fortified military installation, where players must fight through waves of enemy soldiers and take down the evil mastermind behind the villainous organization. The boss of this stage is a massive tank with multiple turrets that require careful strategy to defeat.
+- Stage 5: The final stage happens in a field filled with landmines, tanks, mortars and enemies. On top of that we'll be receiving bombs from fighter planes on top of us. After a while we infiltrate an enemy base/airport where, after progressing a while we'll fight off more enemies and a the final boss, a huge armed blue tank that, once defeated, its pilot will jump out and fight us.
 
 **FINAL BOSS FIGHT**
 
