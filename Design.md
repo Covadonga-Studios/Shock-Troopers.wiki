@@ -6,47 +6,48 @@ Our main objective is, controlling a special-operations international team of ei
 **Analysis of each level:**
 -
 There's a grand total of 15 levels (5 per each route) and a final boss fight in common against a powerful enemy that we'll have to fight off on top of a plane.
-The final fight is kind of challenging, we'll have to fight against the enemy's various weapons and defenses. The boss has a variety of attacks, including machine guns and missiles, among others that the player must dodge or destroy while draining the boss's health.
-With the fight being so challenging, we'll have to decide propperly the route to take. There's three routes. Mountain, Jungle and Valley, each one leading to the same boss fight and offering a unique set of levels and enemies, which can affect the player's tragectory until they reach the final boss fight. That's why, even though the result should be the same, we have to choose carefully and taking into account the things we'll find in our way and the profile of our characters so that we can reach the final boss in the best shape possible.
+With this final fight being so challenging, we'll have to decide propperly the route to take. There's three routes. Mountain, Jungle and Valley, each one leading to the same boss fight and offering a unique set of levels and enemies, which can affect the player's tragectory until they reach the final boss fight. That's why, even though the result should be the same, we have to choose carefully and taking into account the things we'll find in our way and the profile of our characters so that we can reach the final boss in the best shape possible.
 
 Next, we'll be talking about every level divided by routes:
 
 **Route 1: Jungle**
 
-1.1 Jungle: (takes place in a dense jungle, enemy soldiers hidden behind trees and bushes and lots of landmines.)
+- Stage 1: The first level takes place in a dense jungle environment, where players must navigate through the foliage while fending off enemy soldiers and tanks. The boss of this stage is a massive tank that fires powerful missiles and requires precise dodging to defeat.
 
-1.2 Village: (takes place in a small village, traverse the narrow streets while killing enemy soldiers and avoiding exploding barrels.)
+- Stage 2: The second level takes place in a road that the player will traverse in a motorcycle while avoiding falling debris and taking out enemy soldiers. After that, the player falls in a river where we must fight more enemies the boss of this stage is another powerful tank that requires precise dodging to defeat
 
-1.3 Factory: (takes place in a factory, destroy machinery and fight off enemy soldiers.)
+- Stage 3: The second level of the game takes place in a small village market that has been overrun by enemy forces. We must fight our way through the narrow streets and buildings, facing off against a variety of enemy soldiers and armored vehicles. The mid level boss is pair of what looks like cybernetically enhanced ninja-soldiers. The fight takes place in a billiard bar. After that we get out of the village an fight  more enemies and tanks between mills and debri. The final boss is another powerful tank that requires precise dodging to defeat. Once the tank is defeated, its pilot comes out to fight us with reinforcements.
 
-1.4 Airport: (takes place in an airport, with enemy soldiers and tanks, we have ro reach the end of the runway.)
+- Stage 4: On the fourth stage we fight against enemy soldiers, mortars, missile launchers, landmines and parachuters. We can equip multiple weapons, including a flamethrower and a missile launcher among others. The final boss is a heavily armed helicopter that shoots bullets and missiles to us, with a pilot that throws grenades.
 
-1.5 Boss Battle: (takes place in a bridge, where we'll fight an helicopter.)
+- Stage 5: We are again inside the dense jungle fighting against enemies, mortars, landmines, and parachuters as well as land vehicles and turrets. Life boosters are really important to get through this level, as well as precise dodgin. Once we're through the jungle we get inside a missile silo where enemy jetpack riders and bazooka launchers will come to stop us. The boss of this stage is a strong enemy with a modified forklift that has spikes on the front and launches missiles through the back. Once we destroy the vehicle, we'll have to face the pilot.
 
 **Route 2: Valley**
 
-2.1 Valley: (takes place in a rocky valley, kill soldiers hiding behind boulders and rocks, and avoid falling rocks.)
+- Stage 1: The first level takes place in a rocky valley area, where players must fight through waves of enemy soldiers and tanks while navigating narrow pathways and avoiding hazards such as exploding barrels. The boss of this stage is a giant tank that requires precise dodging and strategic use of cover to defeat.
 
-2.2 Canyon: (takes place inside a canyon, we must navigate through narrow passages killing soldiers and avoiding falling boulders.)
+- Stage 2: The second level takes place in a snowy mountain area, with players navigating through icy slopes while avoiding falling boulders and taking out enemy soldiers and turrets. The boss of this stage is a helicopter that fires missiles and machine gun bullets while swooping down to attack.
 
-2.3 Military Base: (takes place inside a military base, we must fight off soldiers and tanks while destroying the targets.)
+- Stage 3: The third level takes place in a military base, where players must infiltrate the facility while avoiding laser beams and fighting off enemy soldiers and robotic enemies. The boss of this stage is a giant robotic scorpion that shoots lasers and rockets.
 
-2.4 Harbor: (takes place in a harbor, we must kill soldiers and gunboats trying to stop the us from reaching the end of the pier.)
+- Stage 4: The fourth level takes place in a city area, where players must fight through streets and buildings while taking out enemy soldiers and tanks. The boss of this stage is a heavily armored tank that requires precise aiming and dodging to defeat.
 
-2.5 Boss Battle: (takes place in a bridge, where we'll fight an helicopter.)
+- Stage 5: The final stage takes place in a heavily fortified military installation, where players must fight through waves of enemy soldiers and take down the evil mastermind behind the villainous organization. The boss of this stage is a massive tank with multiple turrets that require careful strategy to defeat.
 
 **Route 3: Mountain**
 
-3.1 Mountain: (takes place in a snowy mountain range, we must kill soldiers hiding behind trees and rocks while avoiding falling icicles.)
+- Stage 1: The first level takes place in a forest area, where players must fight through waves of enemy soldiers and vehicles while avoiding hazards such as exploding barrels and falling logs. The boss of this stage is a helicopter that fires missiles and machine gun bullets while swooping down to attack.
 
-3.2 Frozen Wasteland: (takes place in a frozen wasteland, we must navigate through narrow passages, killing soldiers and avoiding avalanches.)
+- Stage 2: The second level takes place in a snowy mountain area, with players navigating through icy slopes while avoiding falling boulders and taking out enemy soldiers and turrets. The boss of this stage is a giant tank that requires precise dodging and strategic use of cover to defeat.
 
-3.3 Underground Base: (takes place inside an underground base, we must kill soldiers and robots while destroying the targets.)
+- Stage 3: The third level takes place in a military base, where players must infiltrate the facility while avoiding laser beams and fighting off enemy soldiers and robotic enemies. The boss of this stage is a giant robotic scorpion that shoots lasers and rockets.
 
-3.4 Missile Silo: (takes place in a missile silo, we must kill soldiers and turrets trying to stop the us from reaching the control room.)
+- Stage 4: The fourth level takes place in a city area, where players must fight through streets and buildings while taking out enemy soldiers and tanks. The boss of this stage is a heavily armored tank that requires precise aiming and dodging to defeat.
 
-3.5 Boss Battle: (takes place in a bridge, where we'll fight an helicopter.)
+- Stage 5: The final stage takes place in a heavily fortified military installation, where players must fight through waves of enemy soldiers and take down the evil mastermind behind the villainous organization. The boss of this stage is a massive tank with multiple turrets that require careful strategy to defeat.
 
+**FINAL BOSS FIGHT**
+The final fight is kind of challenging, we'll have to fight against the enemy's various weapons and defenses including soldiers and tanks among others. ONce we're through the preparation final level, we'll have to rescue the granddaughter on top of a plane, dodging turret shots, enemy jetpack riders and LOTS of bullets. The final boss itself is the villain that keeps popping up in the cutscenes, his attacks are kind of predicatble and easy to dodge. He has a missile launcher, a katana and a light machine gun. Once we kill him, the credits pop up after some cutscenes and the game is over.
 
 **Gameplay:**
 -
