@@ -23,7 +23,7 @@ Next, we'll be talking about every level divided by routes:
 - Stage 5: We are again inside the dense jungle fighting against enemies, mortars, landmines, and parachuters as well as land vehicles and turrets. Life boosters are really important to get through this level, as well as precise dodgin. Once we're through the jungle we get inside a missile silo where enemy jetpack riders and bazooka launchers will come to stop us. The boss of this stage is a strong enemy with a modified forklift that has spikes on the front and launches missiles through the back. Once we destroy the vehicle, we'll have to face the pilot.
 
 
-![image](https://user-images.githubusercontent.com/74564975/222974282-c4f5eae6-dd20-41dc-ae80-76e88098ef34.png)
+    ![image](https://user-images.githubusercontent.com/74564975/222974282-c4f5eae6-dd20-41dc-ae80-76e88098ef34.png)
 
 
 
@@ -41,7 +41,7 @@ Next, we'll be talking about every level divided by routes:
 
 
 
-![image](https://user-images.githubusercontent.com/74564975/222974303-ed211d04-ef64-4437-b109-f9703ab9f94f.png)
+    ![image](https://user-images.githubusercontent.com/74564975/222974572-30e6f8b9-67c6-4157-bd1d-b19802fb63eb.png)
 
 
 
@@ -59,7 +59,7 @@ Next, we'll be talking about every level divided by routes:
 
 
 
-![image](https://user-images.githubusercontent.com/74564975/222974474-2c58e562-131f-43b4-9ff7-71e9b8f961cd.png)
+    ![image](https://user-images.githubusercontent.com/74564975/222974474-2c58e562-131f-43b4-9ff7-71e9b8f961cd.png)
 
 
 
@@ -112,7 +112,7 @@ The controls for Shock Troopers on the Neo Geo are relatively simple and intuiti
 
 5. **D** - (used to activate the special ability.)
 
-![image](https://user-images.githubusercontent.com/74564975/222974407-6a80d889-0f33-4ddd-b3b2-5596d44221e4.png)
+    ![image](https://user-images.githubusercontent.com/74564975/222974407-6a80d889-0f33-4ddd-b3b2-5596d44221e4.png)
 
 
 The controls, even though seeming pretty simple, can go deep with a high skill ceiling because the game implements some advanced techniques that can be used to improve gameplay. For example, the ability to roll to dodge enemy attacks or to take cover behind objects in the environment. In our opinion, the game has this golden ratio that we gamers enjoy so much, "easy to learn but difficult to master", providing players with a satisfying and challenging experience.
