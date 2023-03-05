@@ -40,3 +40,5 @@ Shock Troopers was developed by Saurus and published in 11 november of 1997 by S
 - https://es.wikipedia.org/wiki/Matamarcianos#Run_and_gun
 
 - https://www.youtube.com/watch?v=7bRWjc3yfiU
+
+- https://en.wikipedia.org/wiki/Shock_Troopers
