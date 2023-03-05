@@ -59,7 +59,7 @@ Next, we'll be talking about every level divided by routes:
 
 
 
-![image](https://user-images.githubusercontent.com/74564975/222974344-7e78c4c3-fa1c-4463-989c-f90178326e76.png)
+![image](https://user-images.githubusercontent.com/74564975/222974474-2c58e562-131f-43b4-9ff7-71e9b8f961cd.png)
 
 
 
