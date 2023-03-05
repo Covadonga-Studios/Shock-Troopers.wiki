@@ -37,5 +37,6 @@ In the bottom part of the screen you can see how many special abilities (left ic
 
 # UI Spritesheet
 
-
+![Neo Geo NGCD - Shock Troopers - Character Select](https://user-images.githubusercontent.com/125265329/222691573-e6f14877-cc51-4d35-bdea-77ed1e4962a4.png)
+![Neo Geo NGCD - Shock Troopers - Player Spawn Indicator](https://user-images.githubusercontent.com/125265329/222691735-17253878-b9e3-43da-ac35-60a51bc85457.png)
 
