@@ -27,6 +27,7 @@ Talking about the RAM, it had chips all around the plate of the SONY company: 64
 About GPU the Neo Geo had two custom chips: the 91 and the SPC2A2, thanks to them it could generate a framerate of 59,599 frames /second, images in movement of 4096 colours from a palette of 65k with a resolution of 320x224, it also could bear up to three planes in scroll and 380 sprites in movement simultaneously(something impossible for Mega Drive or Super Nintendo). 
 
 For the sound section the Neo Geo had a Yamaha YM2610, this chip gave the console 15 channels of CD quality a 7 channels of digital sound effects, it was supported by the z80 CPU for it to work correctly, the same way as the Mega Drive did.
+![image](https://user-images.githubusercontent.com/60668777/222961814-aee8f970-da68-4dd2-ba25-d6fce3f93c8b.png)
 
 
 ## HISTORY OF THE GAME
