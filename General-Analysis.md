@@ -33,6 +33,9 @@ For the sound section the Neo Geo had a Yamaha YM2610, this chip gave the consol
 ## HISTORY OF THE GAME
 Shock Troopers was developed by Saurus and published in 11 november of 1997 by SNK for the Neo Geo Arcade System, and also for the Neo Geo AES not much later. After this it was re-released for Play Station 2, PSP, Wii, Play Station 3, Linux, Macintosh, Microsoft Windows and Nintendo Switch. It has a sequel called Shock Troopers: 2nd Squad with an unrelated story and completely different characters.
 
+![image](https://user-images.githubusercontent.com/60668777/222971296-5afc9097-9ae8-415b-b3d5-6d3f7a1d4838.png)
+
+
 ## BIBLIOGRAPHY
 - https://wiki.neogeodev.org/index.php?title=Framerate
 
