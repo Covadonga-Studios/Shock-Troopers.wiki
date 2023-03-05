@@ -22,6 +22,11 @@ Next, we'll be talking about every level divided by routes:
 
 - Stage 5: We are again inside the dense jungle fighting against enemies, mortars, landmines, and parachuters as well as land vehicles and turrets. Life boosters are really important to get through this level, as well as precise dodgin. Once we're through the jungle we get inside a missile silo where enemy jetpack riders and bazooka launchers will come to stop us. The boss of this stage is a strong enemy with a modified forklift that has spikes on the front and launches missiles through the back. Once we destroy the vehicle, we'll have to face the pilot.
 
+
+![image](https://user-images.githubusercontent.com/74564975/222974282-c4f5eae6-dd20-41dc-ae80-76e88098ef34.png)
+
+
+
 **Route 2: Valley**
 
 - Stage 1: The first level of the Valley route takes place in a dock, where we'll ahve to fight enemies and board a ship where we'll fight jetpack riders, enemy boats and the final boss of the level that is a heavily armed plane with turrets and bombs that deploys parachuters.
@@ -34,6 +39,12 @@ Next, we'll be talking about every level divided by routes:
 
 - Stage 5: The final stage of the Valley route takes place in what looks to be a really high bridge where we'll have to climb while defeating various soldiers, parachuters, tanks and motorcycle riders. Once we're throught the bridge, we'll be in city filled with soldiers, tanks and landmines. When we get inside a building we'll find turrets, tanks adn more soldiers that, when defeated, will spawn the mid lvel boss. The mid level boss is, again, a pair of what looks like cybernetically enhanced ninja-soldiers. After beating them, we'll fight against the real boss, a heavily armed tank and its pilot.
 
+
+
+![image](https://user-images.githubusercontent.com/74564975/222974303-ed211d04-ef64-4437-b109-f9703ab9f94f.png)
+
+
+
 **Route 3: Mountain**
 
 - Stage 1: The first stage of the mountain route takes place in what looks to be like an ascending route filled with landmines, enemy soldiers and turrets. We encounter a fighter jet that shoots bullets and missiles and acts as a mid level boss. After beating it, we progress a bit more and end up fighting a heavily armed tank as a final boss.
@@ -45,6 +56,12 @@ Next, we'll be talking about every level divided by routes:
 - Stage 4: For the fourth stage we are on top of a snowy mountain fighting enemies, turrets and land vehicles while dodging rockets and grenades. After a while, mortars, jetpack riders and armored vehicles will appear and we'll have to defeat those as well. When approaching the end of the level, we find heavy turrets, more mortars and enemies disguised as snowmans. The final boss is, again, a heavily armed helicopter that shoots bullets and missiles.
 
 - Stage 5: The final stage happens in a field filled with landmines, tanks, mortars and enemies. On top of that we'll be receiving bombs from fighter planes on top of us. After a while we infiltrate an enemy base/airport where, after progressing a while we'll fight off more enemies and a the final boss, a huge armed blue tank that, once defeated, its pilot will jump out and fight us.
+
+
+
+![image](https://user-images.githubusercontent.com/74564975/222974344-7e78c4c3-fa1c-4463-989c-f90178326e76.png)
+
+
 
 **FINAL BOSS FIGHT**
 
@@ -94,5 +111,8 @@ The controls for Shock Troopers on the Neo Geo are relatively simple and intuiti
 4. **C** - (used to perform a melee attack.)
 
 5. **D** - (used to activate the special ability.)
+
+![image](https://user-images.githubusercontent.com/74564975/222974374-2a53c173-5ca6-490a-a226-aab25b2837c5.png)
+
 
 The controls, even though seeming pretty simple, can go deep with a high skill ceiling because the game implements some advanced techniques that can be used to improve gameplay. For example, the ability to roll to dodge enemy attacks or to take cover behind objects in the environment. In our opinion, the game has this golden ratio that we gamers enjoy so much, "easy to learn but difficult to master", providing players with a satisfying and challenging experience.
