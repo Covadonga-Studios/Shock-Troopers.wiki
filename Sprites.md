@@ -18,3 +18,11 @@
 
 ![Neo Geo NGCD - Shock Troopers - Character Select](https://user-images.githubusercontent.com/125265329/222691573-e6f14877-cc51-4d35-bdea-77ed1e4962a4.png)
 ![Neo Geo NGCD - Shock Troopers - Player Spawn Indicator](https://user-images.githubusercontent.com/125265329/222691735-17253878-b9e3-43da-ac35-60a51bc85457.png)
+
+
+***
+
+
+# Tileset
+![Shock_troopers_tileset_part_1](https://user-images.githubusercontent.com/125265329/222987067-49c10440-dba1-4991-aeb3-1c8ffccfcf5c.jpg)
+
