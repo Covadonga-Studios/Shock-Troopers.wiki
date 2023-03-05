@@ -2,6 +2,7 @@
 ## THE GENRE
 Shock Troopers it's a Run and Gun game, this is a type of shoot'em up. Originally shot'em up games born with the Spacewar!, this games later evolved and diversificated to fixed, rail, tube, scrolling shoters, bullet hell genre and our's, Run and Gun.
 ![image](https://user-images.githubusercontent.com/60668777/222958451-c714a4fe-7714-426c-9809-e3f06b8aa063.png)
+
 (photo of spacewar!)
 
 In Run and Gun games the main character usually walks on foot and can also ride vehicles. It has a multidirectional shot and movement, this games used to have perspective views with lateral, vertical or isometric desplacement. 
