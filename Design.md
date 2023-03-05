@@ -112,7 +112,7 @@ The controls for Shock Troopers on the Neo Geo are relatively simple and intuiti
 
 5. **D** - (used to activate the special ability.)
 
-![image](https://user-images.githubusercontent.com/74564975/222974374-2a53c173-5ca6-490a-a226-aab25b2837c5.png)
+![image](https://user-images.githubusercontent.com/74564975/222974407-6a80d889-0f33-4ddd-b3b2-5596d44221e4.png)
 
 
 The controls, even though seeming pretty simple, can go deep with a high skill ceiling because the game implements some advanced techniques that can be used to improve gameplay. For example, the ability to roll to dodge enemy attacks or to take cover behind objects in the environment. In our opinion, the game has this golden ratio that we gamers enjoy so much, "easy to learn but difficult to master", providing players with a satisfying and challenging experience.
