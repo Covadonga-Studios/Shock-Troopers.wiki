@@ -60,8 +60,11 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 1.5 [Team](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#team)
 
 2. [Art](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art)
+
 2.1 [Mood Analysis](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art#mood-analysis)
+
 2.2 [Concept Art](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art#concept-art)
+
 
 3. [Audio](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Audio)
 
