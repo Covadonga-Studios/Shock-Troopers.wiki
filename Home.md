@@ -63,3 +63,11 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 [Analysis of each level:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#analysis-of-each-level)
 [Gameplay:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#gameplay)
 [Controls:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#controls)
+
+[General Analysis](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis)
+[The genre](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#the-genre)
+[Similar games](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#similar-games)
+[Positioning](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#positioning)
+[Technical profile](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#technical-profile)
+[History of the game](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#history-of-the-game)
+[Bibliography](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#bibliography)
