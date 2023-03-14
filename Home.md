@@ -57,3 +57,9 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 [Concept Art](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art#concept-art)
 
 [Audio](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Audio)
+
+[Design](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design)
+[Narrative Structure:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#narrative-structure)
+[Analysis of each level:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#analysis-of-each-level)
+[Gameplay:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#gameplay)
+[Controls:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#controls)
