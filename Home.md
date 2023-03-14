@@ -44,3 +44,10 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 -Sergi Gantzer Soler (**Art**)
  [Github Profile](https://github.com/sgantzer12)
+
+[Home](https://github.com/Covadonga-Studios/Shock-Troopers/wiki)
+[Welcome to Project1 - Shock Troopers - Covadonga Studios](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#welcome-to-project1---shock-troopers---covadonga-studios)
+[Covadonga Studios' Logo](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#covadonga-studios-logo)
+[Group Photo](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#group-photo)
+[Our Motto](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#our-motto)
+[Team](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#team)
