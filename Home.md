@@ -25,7 +25,9 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 ![WhatsApp Image 2023-03-13 at 14 23 51 (1)](https://user-images.githubusercontent.com/74564975/225070785-13975fb8-8abc-413f-9ef4-0bc4a004e02f.jpeg)
 
-
+## **Our Motto**
+"Vamos a Covadonga?" 
+-We think it defines our optimistic and future-focused mentality in the work field-
 
 ## **Team**
 -Pau Mora Solé (**Coding**)
