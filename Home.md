@@ -46,9 +46,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
  [Github Profile](https://github.com/sgantzer12)
 
 ## **Index**
-1. [Home](https://github.com/Covadonga-Studios/Shock-Troopers/wiki)
-
-
+**1. [Home](https://github.com/Covadonga-Studios/Shock-Troopers/wiki)**
 
      1.1 [Welcome to Project1 - Shock Troopers - Covadonga Studios](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#welcome-to-project1---shock-troopers---covadonga-studios)
 
@@ -62,19 +60,13 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
      1.6 [Index](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#index)
 
-
-
 2. [Art](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art)
 
      2.1 [Mood Analysis](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art#mood-analysis)
 
      2.2 [Concept Art](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art#concept-art)
 
-
-
 3. [Audio](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Audio)
-
-
 
      3.1 [Design](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design)
 
@@ -86,10 +78,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
      3.5 [Controls:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#controls)
 
-
 4. [General Analysis](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis)
-
-
 
      4.1 [The genre](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#the-genre)
 
@@ -102,8 +91,6 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
      4.5 [History of the game](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#history-of-the-game)
 
      4.6 [Bibliography](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#bibliography)
-
-
 
 5. [Sprites & Level tileset](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset)
 
