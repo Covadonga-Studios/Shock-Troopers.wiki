@@ -6,7 +6,9 @@
 
 The game has an andventure and sci-fi approach, judging from the plot, since a grop of special forces must save a scientist and his granddaughter from an evil organisation that seeks to obtain a powerful drug
 
-Here is some concept art for the game
+# Concept Art
+
+***
 
 
 ![image](https://user-images.githubusercontent.com/125265329/222990923-9f481448-ed0c-4c8f-bfb2-fef8bbbcb737.png)
