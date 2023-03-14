@@ -1,4 +1,4 @@
-# Hey, you found our wiki!
+
 ## Welcome to Project1 - Shock Troopers - Covadonga Studios
 
 For the duration of this semester, as **Covadonga Studios**, we'll be doing our best efforts to recreate the Neo-Geo game, **Shock Troopers**, created in 1997, leading to a series of 6 titles.
