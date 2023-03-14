@@ -20,6 +20,11 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 ![CovadongaStudios](https://user-images.githubusercontent.com/74564975/221546262-7b4d5f70-5780-485d-8219-bff083237abb.jpg)
 
 
+## **Group Photo**
+**Us in Covadonga with our friend Pelayo**
+
+![WhatsApp Image 2023-03-13 at 14 23 51](https://user-images.githubusercontent.com/74564975/225070570-caf16586-6888-42a2-966b-a69863caaa93.jpeg)
+
 
 ## **Team**
 -Pau Mora Solé (**Coding**)
