@@ -46,10 +46,16 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
  [Github Profile](https://github.com/sgantzer12)
 
 [Home](https://github.com/Covadonga-Studios/Shock-Troopers/wiki)
+
+
 [Welcome to Project1 - Shock Troopers - Covadonga Studios](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#welcome-to-project1---shock-troopers---covadonga-studios)
+
 [Covadonga Studios' Logo](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#covadonga-studios-logo)
+
 [Group Photo](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#group-photo)
+
 [Our Motto](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#our-motto)
+
 [Team](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#team)
 
 [Art](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art)
@@ -58,23 +64,42 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 [Audio](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Audio)
 
+
 [Design](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design)
+
 [Narrative Structure:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#narrative-structure)
+
 [Analysis of each level:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#analysis-of-each-level)
+
 [Gameplay:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#gameplay)
+
 [Controls:](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design#controls)
 
+
 [General Analysis](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis)
+
+
 [The genre](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#the-genre)
+
 [Similar games](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#similar-games)
+
 [Positioning](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#positioning)
+
 [Technical profile](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#technical-profile)
+
 [History of the game](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#history-of-the-game)
+
 [Bibliography](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#bibliography)
 
+
 [Sprites & Level tileset](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset)
+
 [Player Character](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#player-character)
+
 [Item Drops](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#item-drops)
+
 [UI](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#ui)
+
 [Tileset](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#tileset)
+
 [Enemies and bosses](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#enemies-and-bosses)
