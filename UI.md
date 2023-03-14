@@ -40,3 +40,11 @@ In the bottom part of the screen you can see how many special abilities (left ic
 ![Neo Geo NGCD - Shock Troopers - Character Select](https://user-images.githubusercontent.com/125265329/222691573-e6f14877-cc51-4d35-bdea-77ed1e4962a4.png)
 ![Neo Geo NGCD - Shock Troopers - Player Spawn Indicator](https://user-images.githubusercontent.com/125265329/222691735-17253878-b9e3-43da-ac35-60a51bc85457.png)
 
+[UI](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/UI)
+[Menus](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/UI#menus)
+[Title Screen](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/UI#title-screen)
+[Character selection](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/UI#character-selection)
+[World map](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/UI#world-map)
+[General UI](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/UI#general-ui)
+[UI Spritesheet](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/UI#ui-spritesheet)
+
