@@ -6,7 +6,7 @@
 
 The game has an adventure and sci-fi approach, judging from the plot, since a grop of special forces must save a scientist and his granddaughter from an evil organisation that seeks to obtain a powerful drug. The atmosphere of the game is similar to metal slug, except Shock troopers is a top-down game, as oposed to a sidescroller, the graphics have a cartoonish, anime-style approach, but with realistic proportions and movement, featuring brutal deaths such as incineration, amputation or even a body exploding with all the parts flying in some versions of the game (the censored ones do not feature blood and only have regular two death animations: falling on the ground or burning), so in some cases the game can get pretty gory.
 
-The game features a diverse cast with different nationalities. According to the concept art shown below, Jackal, Milky and Big Mama are from the USA, with milky being from Los Angeles and Big Mama from Detroit (although she was born near Ruanda, Central Africa), Marie Bee is from Berlin, Germany, Loki is from Huanghe, China, Southern Cross is from Tanzania, South Africa, Big Mama was born in Ruanda, Central Africa, but wasMaru is from Manchester, England and Rio's place (and date) of birth is unknown
+The game features a diverse cast with different nationalities. According to the concept art shown below, Jackal, Milky and Big Mama are from the USA, with milky being from Los Angeles and Big Mama from Detroit (although she was born near Ruanda, Central Africa), Marie Bee is from Berlin, Germany, Loki is from near Huanghe, China, Southern Cross is from Tanzania, South Africa, Big Mama was born in Ruanda, Central Africa, but wasMaru is from Manchester, England and Rio's place (and date) of birth is unknown
 
 
 
