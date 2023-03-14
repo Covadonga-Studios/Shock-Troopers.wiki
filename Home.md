@@ -46,7 +46,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
  [Github Profile](https://github.com/sgantzer12)
 
 ## **Index**
-**1. [Home](https://github.com/Covadonga-Studios/Shock-Troopers/wiki)**
+##1. [Home](https://github.com/Covadonga-Studios/Shock-Troopers/wiki)
 
      1.1 [Welcome to Project1 - Shock Troopers - Covadonga Studios](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#welcome-to-project1---shock-troopers---covadonga-studios)
 
