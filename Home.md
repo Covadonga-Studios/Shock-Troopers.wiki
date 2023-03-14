@@ -71,3 +71,10 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 [Technical profile](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#technical-profile)
 [History of the game](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#history-of-the-game)
 [Bibliography](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#bibliography)
+
+[Sprites & Level tileset](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset)
+[Player Character](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#player-character)
+[Item Drops](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#item-drops)
+[UI](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#ui)
+[Tileset](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#tileset)
+[Enemies and bosses](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset#enemies-and-bosses)
