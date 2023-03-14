@@ -21,9 +21,10 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 
 
 ## **Group Photo**
-**Us in Covadonga with our friend Pelayo**
+(**Us in Covadonga with our friend Pelayo**)
 
-![WhatsApp Image 2023-03-13 at 14 23 51](https://user-images.githubusercontent.com/74564975/225070570-caf16586-6888-42a2-966b-a69863caaa93.jpeg)
+![WhatsApp Image 2023-03-13 at 14 23 51 (1)](https://user-images.githubusercontent.com/74564975/225070785-13975fb8-8abc-413f-9ef4-0bc4a004e02f.jpeg)
+
 
 
 ## **Team**
