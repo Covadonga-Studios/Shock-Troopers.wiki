@@ -49,6 +49,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 1. [Home](https://github.com/Covadonga-Studios/Shock-Troopers/wiki)
 
 
+
      1.1 [Welcome to Project1 - Shock Troopers - Covadonga Studios](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#welcome-to-project1---shock-troopers---covadonga-studios)
 
      1.2 [Covadonga Studios' Logo](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#covadonga-studios-logo)
@@ -62,6 +63,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
      1.6 [Index](https://github.com/Covadonga-Studios/Shock-Troopers/wiki#index)
 
 
+
 2. [Art](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art)
 
      2.1 [Mood Analysis](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art#mood-analysis)
@@ -69,7 +71,9 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
      2.2 [Concept Art](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Art#concept-art)
 
 
+
 3. [Audio](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Audio)
+
 
 
      3.1 [Design](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Design)
@@ -86,6 +90,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 4. [General Analysis](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis)
 
 
+
      4.1 [The genre](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#the-genre)
 
      4.2 [Similar games](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#similar-games)
@@ -97,6 +102,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
      4.5 [History of the game](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#history-of-the-game)
 
      4.6 [Bibliography](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/General-Analysis#bibliography)
+
 
 
 5. [Sprites & Level tileset](https://github.com/Covadonga-Studios/Shock-Troopers/wiki/Sprites-&-Level-tileset)
