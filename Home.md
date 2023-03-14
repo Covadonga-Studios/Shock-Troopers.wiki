@@ -45,6 +45,7 @@ The gameplay itself is pretty intuitive, containing eight way movement and shoot
 -Sergi Gantzer Soler (**Art**)
  [Github Profile](https://github.com/sgantzer12)
 
+## **Index**
 [Home](https://github.com/Covadonga-Studios/Shock-Troopers/wiki)
 
 
